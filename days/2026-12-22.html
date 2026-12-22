@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Daily Market Report: Dec 22, 2026</title>
+<meta name="description" content="A daily stock market report for Tuesday, Dec 22, 2026, written in plain language for people learning how markets work. It covers the day&#x27;s index moves, a scoreboard, what moved the market, the biggest S&amp;P 500 movers, market health and breadth, sectors, futures and after-hours news, rates and the Fed, volatility and the next session, with interactive charts. A dark finance dashboard with a light mode switch. This is the archived copy of that day.">
+<script>try{if(localStorage.getItem("mw-mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+<style>
+:root{color-scheme:dark;
+--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eff2);--mut:light-dark(#56636c,#98aab4);
+--panel:light-dark(#e3ecf0,#17242b);--card:light-dark(#ffffff,#1b2a32);--line:light-dark(#d3dde2,#2b3c45);--line2:light-dark(#eef2f4,#21313a);
+--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#78b6d4);
+--up:light-dark(#127a44,#4cc38a);--dn:light-dark(#c8102e,#ff6f6f);--upbg:light-dark(#e2f2e9,#173326);--dnbg:light-dark(#fbe5e8,#3a1d22);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);
+--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-mode=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-padding-top:64px}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+a{color:var(--slate)}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin:14px 0 14px;max-width:22ch}
+h2{font-size:clamp(25px,2.8vw,34px);line-height:1.1;margin:0 0 6px}
+h3{font-size:17px;line-height:1.3;margin:0 0 10px;font-weight:600}
+h3 small{color:var(--mut);font-weight:500;font-size:14px;margin-left:6px}
+p{margin:0 0 12px}
+.num,td,.kv b,.big{font-variant-numeric:tabular-nums}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.mut,small{color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:8px 0 0;line-height:1.5}
+/* masthead */
+.mast{border-bottom:1px solid var(--line);padding:22px 0 26px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:5px 12px 5px;letter-spacing:.01em}
+.now{font-size:13px;color:var(--mut);margin:10px 0 0}
+.past{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-width:760px}
+.past li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;background:var(--card);border-radius:10px;padding:14px 18px;align-items:baseline}
+.past li span{font-weight:600}
+.past a{font-weight:500}
+@media(max-width:520px){.past li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.dateline{display:inline-block;margin-left:12px;font-size:14px;color:var(--mut)}
+.stand{font-size:18px;max-width:68ch;margin:0 0 8px}
+.decide{font-size:13px;color:var(--mut);max-width:96ch;margin:0}
+/* nav */
+nav{background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;white-space:nowrap;padding-block:6px}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:6px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--panel)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}}
+/* sections */
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section.tint{background:var(--panel);border-bottom:0}
+.kick{font-size:15px;color:var(--mut);margin:0 0 22px;max-width:75ch}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:28px;align-items:start}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.tint .card{border-color:transparent}
+.prose p{max-width:68ch}
+/* KPI strip */
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);border-radius:10px;background:var(--card);margin:26px 0 0}
+.kpi{padding:14px 16px;border-left:1px solid var(--line)}.kpi:first-child{border-left:0}
+.kpi span{display:block;font-size:13px;color:var(--mut);font-weight:500}
+.kpi b{display:block;font-size:22px;font-weight:600;line-height:1.25;margin-top:2px}
+.kpi em{font-style:normal;font-size:14px;font-weight:600}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi:nth-child(4){border-left:0}.kpi:nth-child(n+4){border-top:1px solid var(--line)}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi{border-left:0;border-top:1px solid var(--line)}.kpi:nth-child(even){border-left:1px solid var(--line)}.kpi:nth-child(-n+2){border-top:0}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding:30px 0 40px;align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.five{list-style:none;counter-reset:f;padding:0;margin:0}
+.five li{counter-increment:f;position:relative;padding:10px 0 10px 38px;border-top:1px solid var(--line);font-size:16px}
+.five li:first-child{border-top:0}
+.five li::before{content:counter(f);position:absolute;left:0;top:11px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;display:grid;place-items:center}
+.five li:last-child::before{background:var(--red);color:#fff}
+.dd{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin-bottom:6px}
+.big{font-family:var(--serif);font-size:clamp(46px,6vw,64px);font-weight:700;line-height:.95}
+.dd p{margin:0;font-size:14px;color:var(--mut);max-width:30ch}
+/* chart */
+.ch{position:relative;width:100%;height:300px;margin-top:8px;touch-action:pan-y}
+.ch.tall{height:360px}.ch.sm{height:220px}.hold .ch{height:190px}
+.ch svg{display:block;width:100%;height:100%;overflow:visible}
+.ch text{font:12px var(--sans);fill:var(--mut)}
+.ch .lab{font-weight:600;fill:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut)}
+.legend i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.tip{position:absolute;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.45;box-shadow:0 4px 18px rgb(0 0 0/.14);white-space:nowrap;opacity:0;transition:opacity .1s;z-index:2}
+.tip b{display:block;font-size:12px;margin-bottom:2px}
+.tip i{display:inline-block;width:10px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+th{font-weight:600;color:var(--mut);font-size:13px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+tbody tr:hover td{background:var(--line2)}
+tr.grp td{text-align:left;font-weight:600;font-size:13px;color:var(--slate);background:transparent;padding-top:18px;border-bottom:1px solid var(--line)}
+td b{font-weight:600}
+.tw{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 8px 6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.chip.dn{background:var(--dnbg)}.chip.up{background:var(--upbg)}.chip.n{background:var(--panel);color:var(--ink)}
+.wk{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.mini{position:relative;width:70px;height:8px;background:var(--line2);border-radius:4px;flex:none}
+.mini i{position:absolute;top:0;bottom:0;border-radius:4px}
+.mini::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+@media(max-width:600px){.mini{display:none}}
+.rsi{position:relative;display:inline-block;width:64px;height:6px;background:var(--line2);border-radius:3px;margin-left:8px;vertical-align:middle}
+.rsi i{position:absolute;top:-3px;width:3px;height:12px;background:var(--ink);border-radius:2px}
+.rsi::before{content:"";position:absolute;left:0;width:30%;top:0;bottom:0;background:var(--dnbg);border-radius:3px 0 0 3px}
+@media(max-width:600px){.rsi{display:none}}
+/* bars */
+.br{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.6em;gap:12px;align-items:center;padding:5px 0;font-size:14px}
+.bt{position:relative;height:18px}
+.bt::before{content:"";position:absolute;left:var(--z,50%);top:-4px;bottom:-4px;width:1px;background:var(--mut)}
+.bt i{position:absolute;top:0;bottom:0;border-radius:4px}
+.bt i.pos{background:var(--up)}.bt i.neg{background:var(--dn)}.bt i.neu{background:var(--slate)}
+.bv{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.br .bl{line-height:1.3}
+.bsub{font-size:12px;color:var(--mut);margin:-2px 0 6px}
+@media(max-width:600px){table{font-size:13px}.br{grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.2em;font-size:13px}}
+/* stories */
+.story{display:flex;flex-direction:column}
+.story h3{font-family:var(--serif);font-size:21px;line-height:1.2}
+.story dl{margin:0}.story dt{font-size:12px;font-weight:600;color:var(--slate);margin-top:12px}.story dd{margin:2px 0 0;font-size:15px}
+.story dt.u{color:var(--red)}
+/* AI */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fact{background:var(--card);border-radius:10px;padding:16px 18px;border-top:3px solid var(--slate)}
+.fact b{display:block;font-size:13px;color:var(--slate);margin-bottom:4px}
+.fact p{margin:0;font-size:15px}
+.fact.you{border-top-color:var(--red)}.fact.you b{color:var(--red)}
+
+.hold{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.hold h3{font-family:var(--serif);font-size:24px;display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.tick{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--mut);background:var(--panel);padding:2px 8px;border-radius:5px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.kv div{background:var(--card);padding:10px 12px}
+.kv b{display:block;font-size:19px;font-weight:600;line-height:1.2}.kv span{font-size:12px;color:var(--mut)}
+@media(max-width:600px){.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ma{font-size:14px;margin:12px 0 0;color:var(--mut)}
+.hold ul{padding-left:18px;font-size:15px;margin:12px 0 0}.hold li{margin:6px 0}
+.hold .note{border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
+/* week ahead */
+.wa{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.wa li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;background:var(--card);border-radius:10px;padding:14px 18px;align-items:baseline}
+.wa li b{font-weight:600}
+.wa li.fed{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){.wa li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.gaps li{margin:8px 0;max-width:80ch}
+.srcs{columns:3 260px;column-gap:28px;font-size:13px;padding-left:18px;margin:0}.srcs li{margin:0 0 6px;break-inside:avoid}
+footer{padding:36px 0 52px;font-size:14px;color:var(--mut)}
+.disc{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);font-size:15px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:12px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root{--bg:light-dark(#f6f8fa,#0b1017);--card:light-dark(white,#121a24);--panel:light-dark(#eef2f5,#101721);--ink:light-dark(#111d2a,#f2f6fc);--mut:light-dark(#546478,#9faec1);--line:light-dark(#dbe2ea,#273241);--line2:var(--line);--slate:light-dark(#007264,#6be5c4);--up:var(--slate);--dn:light-dark(#bd2649,#ff8190);--red:var(--dn);--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:var(--sans);--s1:light-dark(#406ad8,#829eff);--s2:light-dark(#ba6511,#edb36c)}
+html{scroll-padding-top:78px}body{font-variant-numeric:tabular-nums}
+nav{position:sticky;top:0;z-index:10;background:var(--bg)}
+.row,nav .wrap,.short,.brand{display:flex;align-items:center;gap:12px}
+nav .wrap{height:68px}nav .brand{font-size:20px;letter-spacing:-.8px;font-weight:700;padding:0;margin-right:auto;gap:9px}.brand svg{color:var(--slate)}
+.short a{color:var(--mut)}button,summary,input{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 14px;font:500 14px var(--sans);color:var(--ink);cursor:pointer}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+details{position:relative}details>div{position:absolute;right:0;top:45px;padding:10px;display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px #0004;max-height:72vh;overflow:auto}
+#mode{font-size:23px;line-height:18px;width:36px;padding:8px 0}
+button:hover,summary:hover,.stock:hover,nav a:hover{color:var(--slate)}
+.mast{border:0;padding:34px 0 18px}.eyebrow{font:600 11px/1.5 var(--sans);text-transform:uppercase;color:var(--slate);letter-spacing:1.7px;margin-bottom:10px}
+h1{font-size:clamp(33px,3.9vw,53px);letter-spacing:-.047em;max-width:29ch;line-height:1.06;text-wrap:balance;margin:12px 0}
+.mast p{color:var(--mut);margin:0;font-size:17px}
+.kpis,.card,.hold,.tint .card{border:1px solid var(--line);border-radius:17px}
+.kpi{padding:15px 20px}.kpi b{letter-spacing:-.6px;margin:4px 0}.kpi em{font-size:13px}
+small{display:block;color:var(--mut);font-size:12px}.mast small{margin-top:7px}
+.hero{padding:0 clamp(16px,3vw,32px);grid-template-columns:1.85fr 1fr;align-items:stretch;gap:18px}
+.hero .card{padding:23px}.hero h2{font-size:20px;margin:0;letter-spacing:-.6px}.row{justify-content:space-between}
+#range{display:flex;background:var(--bg);padding:3px;border-radius:9px}
+#range button{border:none;background:none;color:var(--mut);font-size:12px;padding:6px 11px;border-radius:6px}
+#range .sel{background:color-mix(in srgb,var(--slate) 15%,transparent);color:var(--slate)}
+.quote{font-size:31px;font-weight:600;letter-spacing:-1px;margin:4px 0}.quote span{font-size:13px;letter-spacing:0;margin-left:7px;font-weight:500}
+.focus .ch{height:246px;--ink:var(--slate)}.focus .tip{color:initial;color:var(--mut)}
+.ch svg{height:auto}.legend{font-size:12px}
+.portfolio a{text-decoration:none;font-size:13px}.portfolio>small{margin:7px 0 13px}
+.stock{display:grid;grid-template-columns:1fr 27% 1fr;align-items:center;border-top:1px solid var(--line);height:76px;color:var(--ink)}
+.stock b{font-size:15px}.stock div:last-child{text-align:right}.stock svg{width:100%;max-width:88px}.stock small{font-size:13px}
+.brief{padding-block:36px}.brief h2,h2{letter-spacing:-.035em;margin-bottom:16px;line-height:1.18;text-wrap:balance}
+.five li::before,.five li:last-child::before{color:var(--slate);background:var(--panel);border-radius:7px}
+.brief small{margin-top:12px}section{padding:54px 0}input{cursor:text;margin:8px 0;width:min(100%,330px);padding:12px}
+[hidden]{display:none!important}article:target{border-color:var(--slate)}.card[style*="sticky"]{top:84px!important}
+@media(max-width:1000px){.hero{grid-template-columns:1.55fr 1fr}.kpi{padding:12px}.short{gap:0}}
+@media(max-width:820px){.short{display:none}.hero{grid-template-columns:1fr}.stock{height:65px}.hero .card{padding:17px}.card[style*="sticky"]{position:static!important}}
+@media(max-width:560px){nav .brand{font-size:16px;gap:4px}.brand svg{width:24px}nav .wrap{gap:6px;height:58px}summary{padding:9px;font-size:12px}.mast{padding-top:24px}.mast p{font-size:15px}.kpi b{font-size:19px}.kpis{margin-top:18px}.kpi{padding:9px 13px}.kpi em{font-size:12px}.hero h2{font-size:17px}#range button{padding:6px 8px}.quote{font-size:24px}.quote span{font-size:11px}.focus .ch{height:226px}.legend{gap:6px 10px;font-size:11px}.ch text{font-size:10px}section{padding:32px 0}.eyebrow{font-size:10px;letter-spacing:1px}.card,.hold{padding:14px}}
+@media print{nav,#search,#range{display:none}html{color-scheme:light!important}.card,.hold,.ch,tr{break-inside:avoid}.scroll{overflow:visible}}
+.arch{margin:0 0 12px}
+
+/* daily additions (layout only, no new colours) */
+.quote span+span{margin-left:12px}
+.why td:last-child{text-align:left;min-width:16em}
+.why td:first-child small{display:block}
+.fut td:first-child small{display:block}
+.after{padding-left:18px;margin:10px 0 0}.after li{margin:8px 0}
+.kv.b3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){.kv.b3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+h3.sub{margin:28px 0 10px}
+.side a{text-decoration:none;font-size:13px}
+.side>small{margin:7px 0 13px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body id="top">
+<nav><div class="wrap row"><a class="brand" href="#top"><svg fill="currentColor" height="30" viewBox="0 0 33 30" width="33"><path d="M0 25 6 12H12L6 25ZM9 25 18 5H24L15 25ZM18 25 27 5H33L24 25Z"></path></svg>Market Daily</a><div class="short"><a href="#day">Overview</a><a href="#movers">Movers</a><a href="#health">Health</a><a href="#futures">Futures</a></div><button aria-label="Switch to light mode" id="mode" type="button">☼</button><details><summary>Contents　⌄</summary><div><a href="#day">Day</a><a href="#score">Scoreboard</a><a href="#stories">What moved it</a><a href="#movers">Movers</a><a href="#health">Health</a><a href="#sectors">Sectors</a><a href="#futures">Futures</a><a href="#econ">Rates &amp; Fed</a><a href="#vol">Volatility</a><a href="#ahead">Next session</a><a href="#gaps">Gaps</a></div></details></div></nav><header class="mast"><div class="wrap"><small class="arch">Archived copy of this day. <a href="../index.html">See the latest report</a></small><div class="eyebrow">Daily market report　 /　 Tuesday, Dec 22, 2026</div><h1>Chip stocks ended the S&amp;P 500&#x27;s four-day rally, though most stocks rose</h1><p>The S&amp;P 500 fell 0.42% and the Nasdaq 100 fell 1.33% on Tuesday after Congress passed new limits on advanced chip exports to China. Outside technology the day was calmer: 9 of 11 sectors rose.</p><div class="kpis">
+<div class="kpi"><span>S&amp;P 500</span><b>7,318.07</b><em class="dn">−0.42%</em></div>
+<div class="kpi"><span>Nasdaq 100</span><b>27,528.26</b><em class="dn">−1.33%</em></div>
+<div class="kpi"><span>Dow Jones</span><b>49,781.23</b><em class="dn">−0.04%</em></div>
+<div class="kpi"><span>Russell 2000</span><b>2,676.87</b><em class="dn">−0.70%</em></div>
+<div class="kpi"><span>10Y Treasury</span><b>5.02%</b><em class="mut">0 bp</em></div>
+<div class="kpi"><span>WTI crude oil</span><b>$84.34</b><em class="up">+3.27%</em></div>
+</div><small>Tuesday closes · Daily changes</small></div></header>
+
+<main>
+<section id="day" style="padding:0"><div class="wrap hero"><div class="card focus"><div class="row"><h2>S&amp;P 500</h2><div id="range"><button data-n="6">1W</button><button data-n="22">1M</button><button data-n="64">3M</button><button class="sel" data-n="0">1Y</button></div></div><div class="quote">7,318.07 <span class="dn">−0.42% today</span><span class="dn">−6.4% from 52-week high</span></div><div class="ch" data-c="^GSPC" data-peak="1"></div></div><div class="card side"><div class="row"><h2>Past five sessions</h2><a href="#score">Scoreboard ↗</a></div><small>Close, and change over the last five trading days</small><div id="idx"></div></div></div><div class="wrap brief"><h2>The day in five points</h2>
+<ol class="five">
+<li>The rally paused. The S&amp;P 500 lost 0.42% to 7,318.07 after four gains in a row, the Nasdaq 100 lost 1.33% and the Dow slipped 18.60 points, or 0.04%.</li>
+<li>Chip stocks did most of the damage. The PHLX Semiconductor index fell 4.57%, with Nvidia down 4.60% and Advanced Micro Devices down 5.80%.</li>
+<li>S&amp;P Global Ratings cut Nvidia&#x27;s credit rating one notch to AA− from AA, citing possible export-control violations and ongoing investigations (CNBC).</li>
+<li>Oil jumped. US crude settled 3.27% higher at $84.34 after reported attacks on Saudi energy sites and on tankers in the Strait of Hormuz (CNBC). Energy was the best sector, up 1.49%.</li>
+<li>What mattered most: this was a technology fall, not a broad one. The technology sector lost 2.28%, yet 309 of the 503 stocks in the S&amp;P 500 rose and 190 fell.</li>
+</ol><small>Daily closes and moving averages from Yahoo Finance. Hover or tap for values. Day changes are close to close. Sector and equal-weight fund figures include dividends. Oil and gold are Tuesday&#x27;s settlement prices, and oil&#x27;s day change follows the February contract. Futures were read at about 6:22 PM ET and Bitcoin at 6:32 PM ET.</small></div></section>
+<section class="tint" id="score"><div class="wrap">
+<div class="eyebrow">01　 /　Scoreboard</div><h2>Scoreboard</h2>
+<p class="kick">Tuesday's closes. Green rose today, red fell.</p>
+<div class="tw scroll"><table><thead><tr><th>Market</th><th>Close</th><th>Day</th><th>Month to date</th><th>Year to date</th></tr></thead><tbody>
+<tr><td><b>S&amp;P 500</b></td><td>7,318.07</td><td><span class="wk"><span class="dn">−0.42%</span><span class="mini"><i style="background:var(--dn);right:50%;width:3.0%"></i></span></span></td><td class="dn">−0.4%</td><td class="up">+6.9%</td></tr>
+<tr><td><b>Nasdaq Composite</b></td><td>24,745.98</td><td><span class="wk"><span class="dn">−1.08%</span><span class="mini"><i style="background:var(--dn);right:50%;width:7.7%"></i></span></span></td><td class="up">+1.1%</td><td class="up">+6.5%</td></tr>
+<tr><td><b>Nasdaq 100</b></td><td>27,528.26</td><td><span class="wk"><span class="dn">−1.33%</span><span class="mini"><i style="background:var(--dn);right:50%;width:9.4%"></i></span></span></td><td class="up">+1.7%</td><td class="up">+9.0%</td></tr>
+<tr><td><b>Dow Jones Industrial Average</b></td><td>49,781.23</td><td><span class="wk"><span class="dn">−0.04%</span><span class="mini"><i style="background:var(--dn);right:50%;width:0.3%"></i></span></span></td><td class="dn">−2.1%</td><td class="up">+3.6%</td></tr>
+<tr><td><b>Russell 2000</b></td><td>2,676.87</td><td><span class="wk"><span class="dn">−0.70%</span><span class="mini"><i style="background:var(--dn);right:50%;width:5.0%"></i></span></span></td><td class="dn">−2.7%</td><td class="up">+7.9%</td></tr>
+<tr><td><b>S&amp;P 500 equal weight (RSP)</b></td><td>$214.52</td><td><span class="wk"><span class="dn">−0.13%</span><span class="mini"><i style="background:var(--dn);right:50%;width:0.9%"></i></span></span></td><td class="dn">−1.1%</td><td class="up">+13.8%</td></tr>
+<tr><td><b>VIX (volatility index)</b></td><td>17.35</td><td><span class="wk"><span>+0.35 pts</span></span></td><td>−4.61 pts</td><td>+2.40 pts</td></tr>
+<tr><td><b>10-year Treasury yield</b></td><td>5.02%</td><td><span class="wk"><span>0 bp</span></span></td><td>+9 bp</td><td>+84 bp</td></tr>
+<tr><td><b>2-year Treasury yield</b></td><td>4.85%</td><td><span class="wk"><span>−1 bp</span></span></td><td>+11 bp</td><td>+138 bp</td></tr>
+<tr><td><b>US dollar index</b></td><td>106.13</td><td><span class="wk"><span class="dn">−0.03%</span><span class="mini"><i style="background:var(--dn);right:50%;width:0.2%"></i></span></span></td><td class="up">+1.7%</td><td class="up">+8.0%</td></tr>
+<tr><td><b>Gold (front futures)</b></td><td>$3,607.30</td><td><span class="wk"><span class="dn">−0.79%</span><span class="mini"><i style="background:var(--dn);right:50%;width:5.6%"></i></span></span></td><td class="dn">−1.6%</td><td class="dn">−16.9%</td></tr>
+<tr><td><b>WTI crude oil (front futures)</b></td><td>$84.34</td><td><span class="wk"><span class="up">+3.27%</span><span class="mini"><i style="background:var(--up);left:50%;width:23.3%"></i></span></span></td><td class="up">+2.4%</td><td class="up">+46.9%</td></tr>
+<tr><td><b>Bitcoin (6:32 PM ET)</b></td><td>$48,158</td><td><span class="wk"><span class="up">+7.03%</span><span class="mini"><i style="background:var(--up);left:50%;width:50.0%"></i></span></span></td><td class="dn">−19.1%</td><td class="dn">−45.0%</td></tr>
+</tbody></table></div>
+<p class="note">Month to date is measured from the Nov 30 close and year to date from the Dec 31, 2025 close. Treasury yields are the Treasury Department&#x27;s daily par yields; bp means basis points, hundredths of a percentage point. VIX and yield changes are in points and are not coloured. Oil and gold are the day&#x27;s settlement prices because futures had already reopened. Oil&#x27;s day change compares the February contract with itself; its month and year bases are the front contract of that time. Bitcoin trades all day, so its day change is Yahoo Finance&#x27;s at the time shown.</p>
+</div></section>
+<section id="stories"><div class="wrap">
+<div class="eyebrow">02　 /　What moved it</div><h2>What moved the market</h2>
+<p class="kick">The three things behind today's move, and what we still don't know.</p>
+<div class="g3">
+<div class="card story"><h3>Congress passed new limits on chip exports to China</h3><dl><dt>What happened</dt><dd>The House passed a package of chip export-control bills on Monday, after the Senate approved it over the weekend (CNBC). It now goes to President Trump. The PHLX Semiconductor index fell 4.57% on Tuesday to 9,662.64.</dd><dt>Why markets cared</dt><dd>The bills would give Congress power over advanced chip exports, make businesses track their chips, and require US allies to restrict more sales of chipmaking equipment to China (Reuters). Investors worry that chip companies would lose sales there.</dd><dt class="u">Still unknown</dt><dd>Whether the president signs it, and how China responds. Dutch equipment maker ASML said the measure could worsen shortages in the chip supply chain (CNBC).</dd></dl></div>
+<div class="card story"><h3>Nvidia&#x27;s credit rating was cut</h3><dl><dt>What happened</dt><dd>S&amp;P Global Ratings lowered Nvidia&#x27;s long-term rating one notch to AA− from AA, with a negative outlook, which means another cut is possible (CNBC). The shares fell 4.60% to $134.93.</dd><dt>Why markets cared</dt><dd>A credit rating is an opinion on how likely a company is to repay its debts. S&amp;P said the business remains strong but pointed to possible export-control violations, ongoing investigations and weak executive oversight (CNBC). Reuters said the cut is unlikely to disrupt Nvidia&#x27;s financing right away, but further cuts could raise borrowing costs.</dd><dt class="u">Still unknown</dt><dd>What the investigations find. S&amp;P said it could lower the rating again if they show real harm to Nvidia&#x27;s reputation or business (CNBC).</dd></dl></div>
+<div class="card story"><h3>Oil rose more than 3% on Middle East attacks</h3><dl><dt>What happened</dt><dd>US crude settled up 3.27% at $84.34 a barrel, and Brent, the international benchmark, rose 3.6% to $93.90 (CNBC). Natural gas producers Expand Energy (+4.96%) and EQT (+4.42%) were the S&amp;P 500&#x27;s two biggest gainers.</dd><dt>Why markets cared</dt><dd>The Houthis claimed attacks on Saudi energy facilities and Iran reported attacks on tankers in the Strait of Hormuz (CNBC). Costlier oil helps energy companies, but it can also add to inflation just as the Fed is raising interest rates.</dd><dt class="u">Still unknown</dt><dd>How much supply is really affected. The reports read for this page gave no figure for lost output.</dd></dl></div>
+</div></div></section>
+<section class="tint" id="movers"><div class="wrap">
+<div class="eyebrow">03　 /　Movers</div><h2>Movers: Chip-design and optical stocks fell most, energy producers rose most</h2>
+<p class="kick">The biggest moves among S&amp;P 500 stocks today, the reason where one was reported, and how the largest companies did. Penny stocks are left out on purpose.</p>
+<div class="g2">
+<div class="card"><h3>Biggest gainers <small>S&amp;P 500</small></h3><div id="gain"></div></div>
+<div class="card"><h3>Biggest decliners <small>S&amp;P 500</small></h3><div id="lose"></div></div>
+</div>
+<div class="g2" style="margin-top:24px">
+<div><div class="tw scroll"><table class="why"><thead><tr><th>Stock</th><th>Day</th><th class="l">Why it moved</th></tr></thead><tbody>
+<tr><td><b>CDNS</b><small>Cadence Design Systems</small></td><td class="dn">−13.86%</td><td>Worry that the export limits could reach sales of chip-design software to China (TradingKey).</td></tr>
+<tr><td><b>COHR</b><small>Coherent</small></td><td class="dn">−12.62%</td><td>Fiber-optic stocks fell with AI hardware after the export bill and Nvidia&#x27;s rating cut (Benzinga). CNBC also cited a US move to limit Chinese firms&#x27; use of US data centers.</td></tr>
+<tr><td><b>SNPS</b><small>Synopsys</small></td><td class="dn">−10.68%</td><td>Fell with rival chip-design software maker Cadence on the same export worry (TradingKey).</td></tr>
+<tr><td><b>TER</b><small>Teradyne</small></td><td class="dn">−8.35%</td><td>Chip-equipment stocks fell after Congress approved the export-control bill (Benzinga).</td></tr>
+<tr><td><b>MRVL</b><small>Marvell Technology</small></td><td class="dn">−7.64%</td><td>Fell with other chip designers on the export-control bill (Benzinga).</td></tr>
+<tr><td><b>AMD</b><small>Advanced Micro Devices</small></td><td class="dn">−5.80%</td><td>Fell with Nvidia and other chip stocks on the export-control bill (Reuters).</td></tr>
+<tr><td><b>NVDA</b><small>Nvidia</small></td><td class="dn">−4.60%</td><td>The export-control bill and S&amp;P&#x27;s cut to its credit rating (Reuters).</td></tr>
+<tr><td><b>ANT</b><small>Anthropic</small></td><td class="dn">−7.17%</td><td>Followed a broader sell-off in AI stocks and chip names (The Motley Fool).</td></tr>
+<tr><td><b>VRT</b><small>Vertiv</small></td><td class="dn">−6.85%</td><td>Electrical-equipment stocks fell on the export bill and doubts about AI data center spending (Benzinga).</td></tr>
+<tr><td><b>EXE</b><small>Expand Energy</small></td><td class="up">+4.96%</td><td>Oil and gas stocks rose on supply worries after attacks in the Gulf, including one on a gas tanker (Benzinga).</td></tr>
+<tr><td><b>EQT</b><small>EQT</small></td><td class="up">+4.42%</td><td>Rose with other oil and gas producers on the same supply worries (Benzinga).</td></tr>
+<tr><td><b>GILD</b><small>Gilead Sciences</small></td><td class="up">+3.76%</td><td>The FDA approved its cell therapy for an advanced form of blood cancer (Reuters, Benzinga).</td></tr>
+</tbody></table></div><p class="note">Moves are close to close, from Stock Analysis. Reasons are as reported by the outlet named; a reported reason is not proof of the cause.</p></div>
+<div class="card"><h3>Largest companies today</h3><div id="mega"></div><p class="note">The 14 most valuable US companies, largest first. Source: Stock Analysis.</p></div>
+</div>
+<h3 class="sub">Analyst calls today <small>rating changes and new price targets</small></h3><div class="tw scroll"><table class="fut"><thead><tr><th>Stock</th><th class="l">Firm</th><th class="l">Call</th><th class="l">Rating</th><th>Price target</th></tr></thead><tbody>
+<tr><td><b>EQT</b><small>EQT</small></td><td class="l">Barclays</td><td class="l">Maintains</td><td class="l">Overweight</td><td>$68 → $66 (−2.9%)</td></tr>
+<tr><td><b>GILD</b><small>Gilead Sciences</small></td><td class="l">B of A Securities</td><td class="l">Maintains</td><td class="l">Buy</td><td>$184 → $186 (+1.1%)</td></tr>
+<tr><td><b>CB</b><small>Chubb</small></td><td class="l">Raymond James</td><td class="l">Downgrades</td><td class="l">Strong Buy → Outperform</td><td>$425 → $400 (−5.9%)</td></tr>
+<tr><td><b>HIG</b><small>The Hartford</small></td><td class="l">Raymond James</td><td class="l">Upgrades</td><td class="l">Outperform → Strong Buy</td><td>$150</td></tr>
+<tr><td><b>BRO</b><small>Brown &amp; Brown</small></td><td class="l">Raymond James</td><td class="l">Downgrades</td><td class="l">Outperform → Market Perform</td><td>—</td></tr>
+<tr><td><b>COIN</b><small>Coinbase</small></td><td class="l">Keefe, Bruyette &amp; Woods</td><td class="l">Downgrades</td><td class="l">Outperform → Market Perform</td><td>$221 → $104 (−52.9%)</td></tr>
+<tr><td><b>MCY</b><small>Mercury General</small></td><td class="l">Raymond James</td><td class="l">Downgrades</td><td class="l">Strong Buy → Outperform</td><td>$100 → $82 (−18.0%)</td></tr>
+<tr><td><b>FHB</b><small>First Hawaiian</small></td><td class="l">StoneX</td><td class="l">Upgrades</td><td class="l">Hold → Buy</td><td>$26</td></tr>
+<tr><td><b>BOH</b><small>Bank of Hawaii</small></td><td class="l">StoneX</td><td class="l">Upgrades</td><td class="l">Hold → Buy</td><td>$68</td></tr>
+<tr><td><b>BLSH</b><small>Bullish</small></td><td class="l">Keefe, Bruyette &amp; Woods</td><td class="l">Upgrades</td><td class="l">Market Perform → Outperform</td><td>$30</td></tr>
+</tbody></table></div><p class="note">Benzinga listed 85 analyst calls rated medium importance or higher on Tuesday; the table shows the two on the day&#x27;s biggest movers, then all eight upgrades and downgrades. Ratings and price targets are those analysts' own opinions, reported here as news. Source: Benzinga.</p>
+</div></section>
+<section id="health"><div class="wrap">
+<div class="eyebrow">04　 /　Health</div><h2>Market health: the S&amp;P 500 sits 6.4% below its high, the other two are in corrections</h2>
+<p class="kick">How far each index sits from its averages and its high after today's close. A correction is 10% or more below the 52-week closing high.</p>
+<div class="tw scroll"><table class="stack"><thead><tr><th>Index</th><th>Close</th><th>Today</th><th>vs 50-day avg</th><th>vs 200-day avg</th><th>From 52-week high</th><th>RSI (14)</th><th>In correction?</th></tr></thead><tbody>
+<tr><td><b>S&amp;P 500</b></td><td>7,318.07</td><td class="dn">−0.42%</td><td class="dn">−1.4%</td><td class="dn">−0.9%</td><td>−6.4%<br/><small>high 7,818.93 on 2026-10-06</small></td><td>52<span class="rsi"><i style="left:52%"></i></span></td><td><span class="chip n">No</span></td></tr>
+<tr><td><b>Nasdaq 100</b></td><td>27,528.26</td><td class="dn">−1.33%</td><td class="dn">−0.8%</td><td class="dn">−2.6%</td><td>−11.8%<br/><small>high 31,224.47 on 2026-10-06</small></td><td>53<span class="rsi"><i style="left:53%"></i></span></td><td><span class="chip dn">Yes</span></td></tr>
+<tr><td><b>Russell 2000</b></td><td>2,676.87</td><td class="dn">−0.70%</td><td class="dn">−2.4%</td><td class="dn">−5.1%</td><td>−12.8%<br/><small>high 3,068.42 on 2026-08-14</small></td><td>46<span class="rsi"><i style="left:46%"></i></span></td><td><span class="chip dn">Yes</span></td></tr>
+</tbody></table></div>
+<h3 class="sub">Breadth today <small>how many S&amp;P 500 stocks took part</small></h3>
+<div class="kv b3">
+<div><b>309 up, 190 down</b><span>S&amp;P 500 stocks today (4 unchanged)</span></div>
+<div><b>40%</b><span>above their 50-day average (202 of 503)</span></div>
+<div><b>52%</b><span>above their 200-day average (261 of 501)</span></div>
+<div><b>6</b><span>with an RSI below 30; 6 above 70</span></div>
+<div><b>2</b><span>at a new 52-week high today</span></div>
+<div><b>0</b><span>at a new 52-week low today</span></div>
+</div>
+<div class="g2" style="margin-top:24px">
+<div class="prose"><p>A correction is a fall of 10% or more from a high. The Nasdaq 100 (11.8% below its high) and the Russell 2000 (12.8% below) are in one; the S&amp;P 500, 6.4% below, is not. All three closed under both their 50-day and 200-day averages, though the S&amp;P 500 is within 1.4% of each. RSI measures how fast prices have moved on a scale of 0 to 100: above 70 is called overbought and below 30 oversold. At 52, 53 and 46, all three are in the middle.</p></div>
+<div class="prose"><p><b>Breadth:</b> More stocks rose than fell in the S&amp;P 500, 309 to 190, even though the index dropped. The equal-weight S&amp;P 500 fund (RSP), which counts every company the same, fell only 0.13% against 0.38% for the regular index fund (SPY). Welltower and Fortinet reached 52-week highs and no S&amp;P 500 stock hit a 52-week low. The wider market was weaker: falling stocks outnumbered rising ones 1.73 to 1 on the Nasdaq exchange and 1.04 to 1 on the NYSE (Reuters). US trading volume was 14.09 billion shares, below the 20-day average of about 19.5 billion (Reuters).</p></div>
+</div>
+<div class="card" style="margin-top:24px"><h3>Stocks above their 50-day average, by sector <small>S&amp;P 500</small></h3><div id="secb"></div><p class="note">Share of each sector's S&amp;P 500 stocks that closed above their own 50-day average. Sector labels are Stock Analysis'.</p></div>
+<div class="g2" style="margin-top:8px">
+<div class="card"><h3>Nasdaq 100, past year</h3><div class="ch" data-c="^NDX" data-peak="1"></div></div>
+<div class="card"><h3>Russell 2000, past year</h3><div class="ch" data-c="^RUT" data-peak="1"></div></div>
+</div>
+<p class="note">Daily closes with 50-day (orange) and 200-day (blue) moving averages, computed from Yahoo Finance data. The S&amp;P 500 chart is at the top of the report. Breadth counts are from Stock Analysis&#x27; screener after the close.</p>
+</div></section>
+<section class="tint" id="sectors"><div class="wrap">
+<div class="eyebrow">05　 /　Sectors</div><h2>Sectors: 9 of 11 rose, but technology fell 2.28%</h2>
+<p class="kick" style="color:var(--ink);font-size:16px">Energy led with a gain of 1.49% as oil rose, followed by communication services (+0.87%) and consumer staples (+0.80%). Technology (−2.28%) and industrials (−0.19%) were the only two that fell. Technology is the largest sector by market value, so its fall outweighed nine gains.</p>
+<div class="g2">
+<div class="card"><h3>Today</h3><div id="secd"></div><p class="note">Daily total return of the SPDR sector ETFs.</p></div>
+<div><div class="tw scroll"><table class="stack"><thead><tr><th>Sector</th><th>ETF</th><th>Day</th><th>Month to date</th><th>Year to date</th></tr></thead><tbody>
+<tr><td><b>Energy</b></td><td>XLE</td><td class="up">+1.49%</td><td class="dn">−0.6%</td><td class="up">+41.1%</td></tr>
+<tr><td><b>Communication services</b></td><td>XLC</td><td class="up">+0.87%</td><td class="up">+6.7%</td><td>−0.0%</td></tr>
+<tr><td><b>Consumer staples</b></td><td>XLP</td><td class="up">+0.80%</td><td class="dn">−2.6%</td><td class="up">+16.6%</td></tr>
+<tr><td><b>Real estate</b></td><td>XLRE</td><td class="up">+0.68%</td><td class="up">+2.2%</td><td class="up">+13.4%</td></tr>
+<tr><td><b>Utilities</b></td><td>XLU</td><td class="up">+0.58%</td><td class="dn">−0.3%</td><td class="up">+3.9%</td></tr>
+<tr><td><b>Financials</b></td><td>XLF</td><td class="up">+0.55%</td><td class="dn">−2.5%</td><td class="up">+2.5%</td></tr>
+<tr><td><b>Consumer discretionary</b></td><td>XLY</td><td class="up">+0.46%</td><td class="dn">−1.6%</td><td class="dn">−0.3%</td></tr>
+<tr><td><b>Health care</b></td><td>XLV</td><td class="up">+0.27%</td><td class="dn">−2.2%</td><td class="up">+17.2%</td></tr>
+<tr><td><b>Materials</b></td><td>XLB</td><td class="up">+0.08%</td><td class="dn">−4.9%</td><td class="up">+10.1%</td></tr>
+<tr><td><b>Industrials</b></td><td>XLI</td><td class="dn">−0.19%</td><td>+0.0%</td><td class="up">+8.5%</td></tr>
+<tr><td><b>Technology</b></td><td>XLK</td><td class="dn">−2.28%</td><td class="up">+1.9%</td><td class="up">+15.0%</td></tr>
+</tbody></table></div><p class="note">Sector returns including dividends, sorted by today's move.</p></div>
+</div></div></section>
+<section id="futures"><div class="wrap">
+<div class="eyebrow">06　 /　Futures</div><h2>Futures and after hours: index futures edged up in early evening trading</h2>
+<p class="kick">Where futures stood when this report was built (about 6:22 PM ET Tuesday, 10-minute delay), and what happened after the 4 PM close.</p>
+<div class="g2">
+<div><div class="tw scroll"><table class="fut"><thead><tr><th>Contract</th><th>Last</th><th>Change</th><th>% change</th></tr></thead><tbody>
+<tr><td><b>S&amp;P 500</b><small>E-mini futures, March 2027</small></td><td>7,395.75</td><td class="up">+12.25</td><td class="up">+0.17%</td></tr>
+<tr><td><b>Nasdaq 100</b><small>E-mini futures, March 2027</small></td><td>27,897.25</td><td class="up">+82.75</td><td class="up">+0.30%</td></tr>
+<tr><td><b>Dow Jones</b><small>Mini Dow futures, March 2027</small></td><td>50,228</td><td class="up">+54</td><td class="up">+0.11%</td></tr>
+<tr><td><b>Russell 2000</b><small>E-mini futures, March 2027</small></td><td>2,701.50</td><td class="up">+4.70</td><td class="up">+0.17%</td></tr>
+<tr><td><b>WTI crude oil</b><small>February 2027 futures</small></td><td>$84.25</td><td class="dn">−0.09</td><td class="dn">−0.11%</td></tr>
+<tr><td><b>Gold</b><small>February 2027 futures</small></td><td>$3,620.70</td><td class="up">+13.40</td><td class="up">+0.37%</td></tr>
+<tr><td><b>10-year Treasury note</b><small>March 2027 futures; a price, not a yield</small></td><td>105.95</td><td class="dn">−0.03</td><td class="dn">−0.03%</td></tr>
+<tr><td><b>Bitcoin</b><small>spot price at 6:32 PM ET, day change</small></td><td>$48,158</td><td class="up">+3,162</td><td class="up">+7.03%</td></tr>
+</tbody></table></div><p class="note">Yahoo Finance quotes. Change is measured from Tuesday&#x27;s settlement price. The stock index futures are the March 2027 contracts, which trade about 1% above the indexes themselves, so compare the percentage change, not the level.</p></div>
+<div class="prose"><p>Futures are contracts that track an index and trade almost around the clock, so they show which way investors are leaning before the next open. They had been open for only about 20 minutes when read: S&amp;P 500 futures were up 0.17% and Nasdaq 100 futures 0.30%. That can change overnight, and Wednesday&#x27;s 8:30 AM inflation report arrives before the stock market opens.</p><h3 style="margin-top:18px">After the bell</h3><ul class="after">
+<li>Bitcoin climbed about 7% on the day to $48,158 at 6:32 PM ET. CNBC linked the rise to a quantum computing report that Anthropic published, after worries earlier this month that such advances could weaken the encryption that protects digital assets.</li>
+<li>Crypto-linked stocks had the two largest after-hours gains in the S&amp;P 500: Coinbase +3.3% and Robinhood +3.0% (Stock Analysis).</li>
+<li>The largest after-hours falls in the S&amp;P 500 were NetApp −2.6% and DexCom −1.9% (Stock Analysis). Reasons were not checked for these.</li>
+<li>No S&amp;P 500 company was listed as reporting results after Tuesday&#x27;s close (Stock Analysis).</li>
+</ul></div>
+</div></div></section>
+<section class="tint" id="econ"><div class="wrap">
+<div class="eyebrow">07　 /　Rates &amp; Fed</div><h2>Rates, the economy and the Fed</h2>
+<p class="kick">Today's data against forecasts, Treasury yields at the close, and what futures expect from the Fed next.</p>
+<div class="g2">
+<div><div class="tw scroll"><table class="stack"><thead><tr><th>Release</th><th>Actual</th><th>Expected</th><th>Prior</th></tr></thead><tbody>
+<tr><td>Consumer confidence, December (Conference Board)</td><td><b class="dn">92.2</b></td><td>101.6</td><td>102.4</td></tr>
+<tr><td>Richmond Fed manufacturing index, December</td><td><b>4</b></td><td>4</td><td>3</td></tr>
+<tr><td>ADP weekly employment change</td><td><b>4.8K</b></td><td>none</td><td>2.8K</td></tr>
+</tbody></table></div>
+<p class="note">Calendar, forecasts and results: ForexFactory. Consumer confidence measures how people feel about jobs, income and business conditions. CNBC gave a different forecast for it, 103.3. Two prior figures were revised: confidence to 102.4 from 103.3, and ADP to 2.8K from 1.3K.</p>
+<div class="tw scroll" style="margin-top:18px"><table><thead><tr><th>Treasury yield</th><th>Close</th><th>Day</th><th>Month to date</th><th>Year to date</th></tr></thead><tbody>
+<tr><td><b>3-month</b></td><td>4.45%</td><td>0 bp</td><td>+13 bp</td><td>+78 bp</td></tr>
+<tr><td><b>2-year</b></td><td>4.85%</td><td>−1 bp</td><td>+11 bp</td><td>+138 bp</td></tr>
+<tr><td><b>5-year</b></td><td>4.86%</td><td>0 bp</td><td>+10 bp</td><td>+113 bp</td></tr>
+<tr><td><b>10-year</b></td><td>5.02%</td><td>0 bp</td><td>+9 bp</td><td>+84 bp</td></tr>
+<tr><td><b>30-year</b></td><td>5.41%</td><td>0 bp</td><td>+10 bp</td><td>+57 bp</td></tr>
+</tbody></table></div>
+<p class="note">US Treasury daily par yields. The 2-year yield slipped 1 bp; the 3-month, 5-year, 10-year and 30-year were unchanged.</p>
+<div class="tw scroll" style="margin-top:18px"><table class="fut"><thead><tr><th>Credit and inflation gauge</th><th>Latest</th><th>Day</th><th>Month to date</th><th>Year to date</th></tr></thead><tbody>
+<tr><td><b>10-year minus 2-year</b><small>the yield curve</small></td><td>+0.17 pts</td><td>+1 bp</td><td>−2 bp</td><td>−54 bp</td></tr>
+<tr><td><b>Junk-bond spread</b><small>extra yield over Treasuries, as of Dec 21</small></td><td>3.57%</td><td>−8 bp</td><td>−3 bp</td><td>+76 bp</td></tr>
+<tr><td><b>Expected inflation, 10 years</b><small>10-year breakeven rate</small></td><td>2.16%</td><td>+1 bp</td><td>+1 bp</td><td>−9 bp</td></tr>
+</tbody></table></div><p class="note">The junk-bond spread is the extra yield lenders ask to hold risky company debt. It narrowed to 3.57 points on Monday, its latest reading, from 3.65, but is wider than the 2.81 at the end of last year. The yield curve row is computed from the Treasury yields above. Junk-bond spread: ICE BofA US High Yield index option-adjusted spread. Expected inflation: the 10-year breakeven inflation rate. Both from FRED (St. Louis Fed).</p></div>
+<div><div class="card"><h3>Market odds for the Jan 27, 2027 Fed meeting</h3><div id="odds"></div><p class="note">CME FedWatch, as of Dec 22, 2026, 5:22 PM CT.</p><p class="note">Second read: Kalshi&#x27;s prediction market implies a Fed funds rate of about 4.33% after the January meeting, against a 4.00% to 4.25% target range now (6:32 PM ET). That points the same way as FedWatch, toward an increase.</p></div>
+<div class="prose" style="margin-top:18px"><p>The 10-year Treasury yield held at 5.02% and the 2-year slipped 1 bp to 4.85%. Futures put the odds of a rate increase on Jan 27 at 82.7%, unchanged from Monday. The dollar index was little changed at 106.13 and gold fell 0.79%.</p></div></div>
+</div></div></section>
+<section id="vol"><div class="wrap g2">
+<div class="prose"><div class="eyebrow">08　 /　Volatility</div><h2>Volatility: the VIX edged up to 17.35</h2>
+<p><b>VIX:</b> The VIX measures how large a swing options traders expect in the S&amp;P 500 over the next 30 days. It rose 0.35 points to 17.35 and traded between 17.08 and 18.22 during the day. Readings above 20 usually go with nervous markets. It is down 8.05 points in five sessions, and its highest close this year was 35.89 on Nov 20.</p>
+<p><b>Options:</b> Cboe&#x27;s latest posted figures are for Monday, Dec 21: total put/call 0.76, equity 0.57 and index 0.87. A put/call ratio compares puts (bets on falls, or insurance against them) with calls (bets on rises); below 1 means more calls traded.</p>
+<p>The VIX rose only a little on a day when chip stocks fell hard, in line with a fall that stayed mostly inside one sector. It does not say what happens next.</p></div>
+<div><div class="card"><h3>VIX, past year</h3><div class="ch tall" data-c="vix"></div><p class="note">Daily closes; dashed line at 20. Source: Yahoo Finance.</p></div>
+<div class="tw scroll" style="margin-top:18px"><table class="fut"><thead><tr><th>Expected swings, by horizon</th><th>Close</th><th>Day</th></tr></thead><tbody>
+<tr><td><b>VIX9D</b><small>the next 9 days</small></td><td>15.00</td><td>+0.17 pts</td></tr>
+<tr><td><b>VIX</b><small>the next 30 days</small></td><td>17.35</td><td>+0.35 pts</td></tr>
+<tr><td><b>VIX3M</b><small>the next 3 months</small></td><td>20.13</td><td>+0.24 pts</td></tr>
+<tr><td><b>VVIX</b><small>how jumpy the VIX itself is</small></td><td>87.35</td><td>−0.03 pts</td></tr>
+</tbody></table></div><p class="note">The 9-day reading (15.00) is below the 3-month one (20.13), so options price calmer days now than later. The VIX moved between 17.08 and 18.22 during the day. VIX9D, VIX and VIX3M are read from S&amp;P 500 option prices, and VVIX from options on the VIX. Source: Cboe; the VIX row is the close used in the rest of this report.</p></div>
+</div></section>
+<section class="tint" id="ahead"><div class="wrap">
+<div class="eyebrow">09　 /　Next session</div><h2>Next session: Wednesday, Dec 23</h2>
+<p class="kick">What is on the calendar for the next trading day, in Eastern time, then the rest of the week.</p>
+<ul class="wa" id="wa">
+<li><b>8:30 AM</b><span>The PCE price index for November, the Fed&#x27;s preferred inflation gauge. Forecast for the core measure, which leaves out food and energy: +0.2% for the month after +0.3%. Economists see core prices up 3.3% from a year earlier (CNBC).</span></li>
+<li><b>Also 8:30 AM</b><span>Final third-quarter GDP, forecast 4.3%, the same as the last estimate. Durable goods orders, forecast −0.7% after +0.2%. Personal income and personal spending, both forecast +0.3%.</span></li>
+<li><b>10:00 AM</b><span>New home sales. Forecast: 655,000 a year after 701,000.</span></li>
+<li><b>10:30 AM</b><span>Weekly US crude oil inventories. Forecast: down 0.9 million barrels after a fall of 2.1 million.</span></li>
+<li><b>Earnings</b><span>No S&amp;P 500 company or other US-listed company worth $20 billion or more is listed as reporting (Stock Analysis).</span></li>
+<li><b>Rest of the week</b><span>Thursday: jobless claims at 8:30 AM, and the stock market closes early at 1:00 PM. Friday: closed for Christmas Day (NYSE).</span></li>
+<li class="fed"><b>Next Fed meeting</b><span>Jan 27, 2027. Futures put the odds of a rate increase at 82.7%.</span></li>
+</ul>
+<p class="note">Economic calendar and forecasts: ForexFactory. Earnings dates: Stock Analysis. Market hours: NYSE.</p>
+</div></section>
+<section id="gaps"><div class="wrap">
+<div class="eyebrow">10　 /　Gaps</div><h2>What this report could not tell you</h2>
+<ul class="gaps">
+<li>Cboe had not posted Tuesday&#x27;s put/call figures when this page was built, so Monday&#x27;s are shown with their date.</li>
+<li>No reason was found for the gains in GoDaddy, HCA Healthcare, Comcast and Cencora. Benzinga&#x27;s stock-move notes and CNBC&#x27;s live page carried none.</li>
+<li>FedWatch&#x27;s odds were 82.7% now, on Monday and a week ago, while CNBC quoted 85% from the same tool this evening. The page shows FedWatch&#x27;s own figures as fetched.</li>
+<li>The forecast for consumer confidence differs by source: 101.6 at ForexFactory and 103.3 at CNBC. The result, 92.2, was below both.</li>
+<li>Oil and gold futures had reopened, so the table uses Tuesday&#x27;s settlement prices. Yahoo Finance&#x27;s price for Monday belonged to a different oil contract, so the day change uses the February contract&#x27;s own Monday settlement, $81.67.</li>
+<li>The junk-bond spread is published a day late, so its latest figure is Monday&#x27;s.</li>
+<li>Futures quotes are delayed 10 minutes and were read about 20 minutes after trading reopened, so they say little about Wednesday.</li>
+<li>Breadth figures come from Stock Analysis&#x27; screener after the close, not from the exchanges. Reuters&#x27; exchange counts are quoted separately.</li>
+<li>The reasons given for the day&#x27;s moves are what the outlets reported. They are explanations after the fact, not measured causes.</li>
+</ul>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+<h3 style="color:var(--ink)">Sources</h3><ul class="srcs">
+<li><a href="https://finance.yahoo.com/">Yahoo Finance: prices, history and quotes (via Firecrawl)</a></li>
+<li><a href="https://stockanalysis.com/stocks/screener/">Stock Analysis: S&amp;P 500 movers, breadth and earnings dates</a></li>
+<li><a href="https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/">Reuters: S&amp;P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade</a></li>
+<li><a href="https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html">CNBC: Nasdaq drops 1% to end four-day rally as chips sell off</a></li>
+<li><a href="https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html">CNBC: Stock futures and evening updates, Tuesday</a></li>
+<li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/">The Motley Fool: Anthropic falls amid tighter AI chip export limits</a></li>
+<li><a href="https://www.tradingkey.com/news/market-movers/262358254-market-movers-cdns-20261222">TradingKey: Cadence Design Systems stock moved down</a></li>
+<li><a href="https://www.benzinga.com/analyst-stock-ratings">Benzinga: analyst ratings and stock-move notes</a></li>
+<li><a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html">CME FedWatch: rate odds</a></li>
+<li><a href="https://kalshi.com/markets/kxfeddecision/kxfeddecision/kxfeddecision-27jan">Kalshi: January Fed decision market</a></li>
+<li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.xml">US Treasury: daily par yield curve rates</a></li>
+<li><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2">FRED: junk-bond spread</a></li>
+<li><a href="https://fred.stlouisfed.org/series/T10YIE">FRED: 10-year expected inflation</a></li>
+<li><a href="https://cdn.cboe.com/data/us/options/market_statistics/daily/2026-12-21_daily_options">Cboe: daily options statistics, Dec 21</a></li>
+<li><a href="https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv">Cboe: 9-day volatility index history</a></li>
+<li><a href="https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv">Cboe: 3-month volatility index history</a></li>
+<li><a href="https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv">Cboe: VVIX history</a></li>
+<li><a href="https://www.forexfactory.com/calendar?week=dec20.2026&amp;permalink=true&amp;impacts=3,2,1,0&amp;event_types=1,2,3,4,5,7,8,9,10,11&amp;currencies=9">ForexFactory: economic calendar</a></li>
+<li><a href="https://www.nyse.com/trade/hours-calendars">NYSE: holidays and trading hours</a></li>
+</ul>
+<p class="note">Built Tuesday, Dec 22, 2026, at about 6:35 PM ET from data fetched in that run through Firecrawl.</p>
+<p class="disc"><b>For learning, not investment advice.</b></p>
+</div></footer>
+<script>
+{
+/* Data for this day, written by build_daily.py. C = line-chart data, same format as the weekly page. */
+const D={"C":{"^GSPC":{"dates":["2025-12-22","2025-12-23","2025-12-24","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22"],"series":[["S&P 500","ink",[6878.49,6909.79,6932.05,6929.94,6905.74,6896.24,6845.5,6858.47,6902.05,6944.82,6920.93,6921.46,6966.28,6977.27,6963.74,6926.6,6944.47,6940.01,6796.86,6875.62,6913.35,6915.61,6950.23,6978.6,6978.03,6969.01,6939.03,6976.44,6917.81,6882.72,6798.4,6932.3,6964.82,6941.81,6941.47,6832.76,6836.17,6843.22,6881.31,6861.89,6909.51,6837.75,6890.07,6946.13,6908.86,6878.88,6881.62,6816.63,6869.5,6830.71,6740.02,6795.99,6781.48,6775.8,6672.62,6632.19,6699.38,6716.09,6624.7,6606.49,6506.48,6581.0,6556.37,6591.9,6477.16,6368.85,6343.72,6528.52,6575.32,6582.69,6611.83,6616.85,6782.81,6824.66,6816.89,6886.24,6967.38,7022.95,7041.28,7126.06,7109.14,7064.01,7137.9,7108.4,7165.08,7173.91,7138.8,7135.95,7209.01,7230.12,7200.75,7259.22,7365.12,7337.11,7398.93,7412.84,7400.96,7444.25,7501.24,7408.5,7403.05,7353.61,7432.97,7445.72,7473.47,7519.12,7520.36,7563.63,7580.06,7599.96,7609.78,7553.68,7584.31,7383.74,7405.73,7386.65,7266.99,7394.3,7431.46,7554.29,7511.35,7420.1,7500.58,7472.79,7365.46,7358.22,7357.49,7354.02,7440.43,7499.36,7483.23,7483.24,7537.43,7503.85,7482.71,7543.64,7575.39,7515.34,7543.59,7572.4,7533.77,7457.69,7443.28,7509.2,7498.96,7408.3,7411.98,7413.18,7428.78,7316.15,7437.63,7489.72,7600.5,7736.52,7723.55,7709.96,7757.64,7753.11,7728.2,7748.5,7798.99,7785.76,7745.06,7691.76,7707.98,7641.16,7674.37,7652.86,7677.28,7675.7,7730.99,7711.76,7686.14,7631.47,7666.6,7747.71,7718.6,7673.52,7636.36,7591.7,7656.98,7619.98,7585.73,7551.81,7637.76,7650.5,7764.7,7764.64,7706.03,7704.13,7743.41,7683.69,7670.84,7651.54,7666.45,7722.72,7773.95,7818.93,7801.77,7765.36,7811.54,7807.24,7805.45,7718.94,7744.06,7659.44,7690.73,7712.57,7757.17,7663.43,7623.68,7676.77,7722.6,7743.98,7720.39,7580.07,7541.4,7568.92,7688.62,7353.73,7376.86,7549.94,7520.93,7619.38,7592.4,7561.67,7416.59,7340.53,7323.63,7175.83,6910.39,7237.17,7201.09,7182.78,7297.49,7344.73,7404.2,7401.26,7405.98,7297.07,7222.54,7257.08,7258.07,7046.57,7066.17,6984.58,6893.46,6974.08,7196.6,7301.33,7349.16,7318.07]],["50-day avg","acc",[6774.13,6779.23,6784.99,6790.16,6795.7,6800.34,6802.55,6805.01,6809.06,6813.19,6815.78,6816.7,6818.21,6819.94,6822.77,6824.5,6826.35,6829.72,6829.73,6832.84,6836.53,6838.19,6840.26,6842.82,6847.63,6852.33,6857.66,6864.84,6870.35,6877.23,6881.14,6885.69,6889.66,6892.25,6894.1,6894.5,6894.63,6894.5,6894.99,6894.82,6896.08,6896.02,6896.09,6896.99,6898.62,6899.87,6901.5,6903.4,6905.3,6905.22,6902.45,6900.17,6897.16,6894.08,6889.42,6884.14,6881.21,6878.37,6872.82,6866.05,6857.76,6850.95,6842.76,6835.05,6825.32,6814.16,6802.15,6793.92,6789.49,6783.63,6777.6,6771.62,6768.27,6765.2,6761.97,6760.32,6760.88,6761.81,6764.28,6769.15,6775.37,6778.0,6781.46,6784.79,6789.27,6796.09,6802.14,6808.0,6814.55,6821.91,6827.74,6836.17,6845.67,6853.49,6863.29,6873.97,6884.36,6896.91,6909.54,6921.1,6934.36,6945.51,6958.54,6971.94,6987.96,7005.7,7022.12,7039.07,7058.17,7078.04,7100.11,7119.56,7140.12,7155.96,7174.53,7194.89,7213.35,7230.67,7247.79,7267.22,7285.21,7301.28,7315.63,7328.59,7339.57,7349.01,7356.81,7363.43,7371.41,7378.88,7386.36,7394.74,7402.74,7410.64,7417.0,7424.39,7433.12,7440.71,7447.4,7454.25,7460.91,7464.88,7466.44,7469.88,7471.88,7471.79,7472.01,7471.39,7469.94,7468.1,7468.79,7471.51,7474.86,7480.68,7485.68,7489.49,7494.24,7498.03,7500.99,7503.96,7507.75,7512.39,7515.6,7521.76,7527.81,7532.9,7541.05,7546.22,7551.14,7553.56,7557.96,7563.79,7567.5,7570.67,7576.7,7584.49,7591.71,7598.1,7602.02,7603.86,7607.34,7610.07,7611.04,7612.0,7615.1,7617.24,7621.02,7626.01,7629.26,7631.89,7636.09,7640.61,7645.16,7648.0,7651.35,7657.64,7664.88,7673.0,7680.46,7689.44,7696.92,7703.27,7707.37,7707.02,7707.43,7706.42,7705.08,7704.27,7704.85,7703.15,7699.64,7697.46,7697.01,7698.05,7698.3,7697.08,7694.42,7692.74,7692.97,7686.53,7679.45,7676.21,7672.91,7672.66,7671.18,7667.46,7661.42,7654.76,7648.51,7640.19,7625.26,7617.6,7609.91,7602.53,7595.72,7589.61,7582.4,7575.13,7569.13,7560.99,7550.57,7542.04,7533.78,7521.68,7509.68,7494.91,7477.3,7460.41,7448.3,7439.02,7429.77,7419.99]],["200-day avg","sup",[6247.46,6253.94,6260.74,6267.39,6274.31,6280.6,6286.45,6292.67,6298.8,6305.21,6311.48,6317.25,6323.2,6329.52,6335.88,6342.6,6349.27,6355.8,6361.43,6368.83,6378.02,6387.29,6397.13,6404.74,6413.29,6421.31,6428.98,6436.88,6445.09,6453.09,6461.29,6469.51,6477.46,6484.74,6491.82,6498.34,6504.72,6511.09,6517.48,6523.35,6529.65,6535.8,6542.1,6548.51,6554.75,6559.93,6564.9,6569.52,6574.28,6578.65,6582.53,6586.81,6591.49,6596.16,6600.51,6604.06,6608.12,6612.14,6615.7,6619.05,6621.73,6624.78,6627.87,6630.83,6633.18,6634.83,6636.44,6638.86,6641.85,6644.6,6647.74,6650.92,6655.0,6659.0,6662.62,6666.59,6670.72,6674.97,6679.15,6683.79,6688.2,6692.12,6696.66,6701.08,6705.59,6710.05,6714.45,6718.79,6723.61,6728.45,6732.96,6737.77,6743.07,6748.21,6753.41,6758.66,6763.72,6768.99,6774.64,6779.87,6785.19,6790.77,6796.28,6802.02,6807.66,6813.55,6819.21,6825.16,6830.83,6836.5,6842.2,6847.72,6853.4,6858.26,6863.31,6868.39,6872.39,6877.17,6881.99,6887.36,6892.41,6897.21,6902.63,6907.75,6912.07,6916.45,6920.77,6924.97,6929.52,6934.07,6938.57,6942.91,6947.56,6952.08,6956.33,6960.73,6965.14,6969.43,6973.96,6978.8,6983.25,6987.23,6991.0,6994.99,6998.91,7002.37,7005.73,7009.23,7012.6,7015.51,7019.93,7024.11,7028.89,7034.22,7039.69,7044.92,7050.03,7055.12,7060.26,7065.31,7070.35,7074.9,7079.17,7083.18,7087.61,7091.61,7095.72,7100.13,7104.54,7109.31,7114.32,7118.72,7122.92,7126.82,7131.47,7136.53,7141.76,7147.05,7152.02,7157.28,7162.55,7167.13,7171.23,7174.92,7178.86,7183.05,7187.73,7192.31,7196.55,7200.72,7205.2,7209.42,7213.34,7217.09,7221.29,7225.82,7230.69,7236.17,7241.31,7245.96,7250.63,7255.12,7259.48,7263.43,7267.62,7271.44,7275.66,7279.93,7284.21,7287.8,7291.31,7295.09,7298.87,7302.71,7306.49,7309.76,7312.74,7315.89,7320.35,7322.74,7325.05,7328.22,7331.08,7334.28,7337.35,7340.32,7342.71,7344.53,7346.55,7348.02,7348.58,7350.1,7351.29,7352.49,7354.27,7356.83,7359.67,7362.46,7365.08,7367.26,7368.83,7370.92,7372.76,7373.26,7374.05,7374.58,7374.64,7375.43,7377.06,7379.41,7382.46,7385.07]]]},"^NDX":{"dates":["2025-12-22","2025-12-23","2025-12-24","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22"],"series":[["Nasdaq 100","ink",[25461.7,25587.83,25656.15,25644.39,25525.56,25462.56,25249.85,25206.17,25401.32,25639.71,25653.9,25507.1,25766.26,25787.66,25741.95,25465.94,25547.07,25529.26,24987.57,25326.58,25518.35,25605.47,25713.21,25939.74,26022.79,25884.3,25552.39,25738.61,25338.62,24891.24,24548.69,25075.77,25268.14,25127.64,25201.26,24687.61,24732.73,24701.6,24898.87,24797.34,25012.62,24708.94,24977.04,25329.04,25034.37,24960.04,24992.6,24720.08,25093.68,25020.41,24643.02,24967.25,24956.47,24965.01,24533.58,24380.73,24655.34,24780.42,24425.09,24355.28,23898.15,24188.59,24002.45,24162.98,23586.99,23132.77,22953.38,23740.19,24019.99,24045.53,24192.17,24202.37,24903.17,25082.09,25116.34,25383.72,25842.0,26204.58,26333.0,26672.43,26590.34,26479.47,26937.28,26782.63,27303.67,27305.68,27029.01,27186.98,27452.12,27710.36,27651.82,28015.06,28599.17,28563.95,29234.99,29320.66,29064.8,29366.94,29580.3,29125.2,28994.37,28818.84,29297.7,29357.27,29481.64,30001.32,29973.57,30223.89,30333.18,30513.86,30660.6,30571.24,30407.81,28957.6,29414.26,29084.5,28508.03,29446.18,29635.95,30543.92,29968.13,29670.95,30406.19,30347.08,29347.27,29220.06,29440.32,29118.24,29774.75,30276.35,29809.13,29329.21,29697.87,29173.02,29252.56,29727.1,29825.11,29264.1,29586.29,29502.6,29025.77,28592.66,28604.23,29155.18,28998.1,28454.81,28128.34,28039.21,27763.13,27192.31,28106.35,28274.2,28776.8,29733.16,29487.79,29373.33,29722.3,29621.8,29525.48,29742.6,30084.5,30046.14,29995.38,29490.96,29426.02,29213.16,29308.86,29023.18,29209.23,29224.52,29641.56,29433.43,29456.97,29077.22,29143.33,29482.32,29544.15,29507.7,29421.55,29103.51,29368.44,29127.16,28937.84,28945.06,29446.98,29644.17,30482.35,30732.4,30470.29,30478.86,30608.13,30276.81,30339.33,30408.5,30501.56,30807.93,31076.44,31224.47,31160.08,30725.81,30883.15,30664.7,30569.48,29950.82,29935.6,29187.55,29529.35,29490.28,29822.52,28958.69,28957.53,29273.4,29651.44,29813.16,29402.51,28384.85,27989.82,28180.26,28437.17,26629.81,26989.99,27907.63,27740.79,28374.25,28289.19,27943.74,27197.15,27001.78,27116.26,26517.05,25028.98,26746.1,26214.17,26046.9,26726.39,27065.43,27523.77,27367.56,27610.99,26895.39,26454.18,26691.38,26852.44,25980.12,26312.85,25951.63,25728.48,26252.68,27406.29,27826.76,27897.92,27528.256]],["50-day avg","acc",[25235.88,25252.64,25274.17,25292.15,25309.52,25322.41,25324.59,25326.17,25336.62,25347.46,25353.38,25347.09,25342.17,25335.53,25335.67,25327.82,25319.31,25321.18,25308.53,25312.46,25321.63,25321.51,25325.1,25333.55,25354.13,25371.66,25386.71,25411.42,25425.38,25442.11,25448.3,25452.34,25457.33,25455.15,25450.47,25437.37,25420.9,25402.81,25389.15,25371.26,25358.95,25339.75,25323.77,25316.61,25313.37,25311.22,25308.41,25309.86,25311.35,25304.83,25288.46,25276.05,25262.06,25248.47,25228.63,25206.99,25195.1,25186.59,25167.06,25141.37,25106.26,25079.89,25044.61,25012.12,24969.02,24922.36,24870.48,24834.7,24815.35,24789.73,24763.2,24735.14,24718.94,24701.79,24683.66,24673.65,24679.44,24688.76,24708.65,24744.27,24785.1,24813.18,24846.56,24879.66,24921.71,24974.07,25020.0,25069.7,25120.77,25179.03,25231.81,25297.94,25370.38,25435.08,25519.09,25606.3,25687.74,25780.68,25870.41,25952.51,26039.54,26116.57,26203.39,26291.24,26390.2,26502.61,26608.98,26717.85,26836.01,26959.18,27094.43,27222.08,27350.19,27446.08,27562.63,27681.66,27792.75,27906.87,28019.19,28149.16,28264.68,28374.05,28484.11,28589.41,28674.03,28750.76,28822.72,28881.0,28949.83,29021.91,29086.29,29143.28,29198.49,29246.3,29285.28,29333.71,29389.63,29431.17,29473.85,29509.7,29537.18,29548.73,29548.83,29560.66,29555.92,29538.6,29519.87,29493.32,29456.97,29418.32,29400.56,29389.66,29379.24,29386.76,29386.89,29374.33,29369.3,29357.26,29341.1,29325.68,29314.16,29303.66,29295.41,29306.07,29306.31,29308.88,29324.9,29316.44,29307.9,29281.52,29274.99,29270.23,29251.25,29225.85,29221.77,29227.02,29229.1,29236.89,29229.82,29206.36,29197.55,29193.51,29178.31,29173.75,29177.64,29175.98,29189.12,29218.49,29236.17,29255.7,29287.34,29321.03,29355.73,29380.79,29410.86,29457.93,29516.89,29580.59,29648.53,29719.2,29774.74,29822.55,29858.4,29862.76,29871.71,29868.0,29864.14,29861.51,29867.45,29851.77,29829.23,29813.77,29806.9,29813.34,29812.87,29796.3,29769.92,29753.06,29737.62,29685.73,29632.7,29602.18,29567.86,29553.8,29536.72,29505.94,29459.0,29408.89,29362.78,29311.05,29224.26,29176.64,29122.17,29064.2,29009.79,28958.22,28899.05,28831.75,28774.56,28702.89,28619.81,28548.11,28478.37,28389.8,28306.03,28208.9,28101.94,28002.51,27927.43,27869.45,27809.74,27747.01]],["200-day avg","sup",[22740.43,22771.21,22802.61,22832.85,22864.35,22893.14,22920.33,22948.94,22977.27,23007.08,23036.58,23063.21,23090.6,23119.95,23149.67,23180.59,23211.94,23242.4,23269.43,23303.46,23344.06,23384.93,23428.05,23462.02,23500.42,23536.39,23570.17,23604.71,23640.12,23673.28,23706.98,23740.98,23773.86,23803.42,23832.27,23858.57,23884.51,23910.16,23935.72,23959.19,23984.42,24009.0,24034.55,24060.88,24085.74,24106.2,24125.18,24142.18,24160.97,24178.93,24194.91,24212.91,24232.29,24251.55,24269.64,24284.47,24301.16,24318.24,24333.66,24347.98,24359.16,24371.49,24383.77,24395.77,24404.72,24410.67,24416.13,24425.27,24437.21,24447.75,24460.12,24472.53,24488.92,24505.04,24519.67,24535.4,24552.38,24570.73,24589.0,24609.97,24629.71,24647.77,24669.03,24689.44,24711.63,24734.01,24755.25,24776.91,24799.75,24823.76,24846.61,24871.36,24898.46,24925.96,24956.32,24986.83,25015.79,25045.84,25077.2,25106.1,25134.98,25165.26,25195.81,25227.5,25258.33,25291.39,25323.2,25356.69,25389.16,25422.48,25456.62,25490.92,25524.39,25552.25,25583.08,25612.79,25637.84,25667.94,25698.49,25733.38,25764.71,25795.98,25831.86,25866.52,25895.09,25922.93,25951.32,25977.71,26007.34,26038.76,26067.34,26092.52,26119.64,26144.38,26168.37,26193.88,26219.2,26242.62,26268.03,26293.56,26316.17,26336.07,26355.69,26377.47,26397.99,26416.34,26432.09,26448.08,26461.22,26471.69,26491.11,26508.73,26529.72,26554.66,26578.81,26601.59,26624.49,26646.97,26670.2,26693.42,26717.06,26738.18,26758.09,26774.95,26793.41,26810.18,26826.86,26844.8,26862.74,26883.22,26906.13,26925.23,26944.85,26962.65,26983.4,27005.77,27029.49,27054.51,27078.42,27103.67,27129.31,27150.58,27170.17,27188.71,27208.77,27230.28,27254.91,27280.54,27304.99,27328.92,27353.82,27376.86,27399.68,27423.28,27449.81,27478.51,27508.23,27541.11,27571.82,27598.72,27625.82,27651.21,27675.77,27697.31,27719.36,27737.98,27759.38,27780.8,27802.91,27819.5,27836.02,27854.85,27874.28,27894.4,27912.71,27927.3,27939.51,27952.77,27970.02,27976.53,27983.89,27995.4,28005.54,28017.71,28029.04,28039.34,28047.57,28053.88,28062.77,28070.9,28073.3,28081.65,28086.38,28090.98,28098.6,28110.49,28124.45,28137.78,28151.34,28161.83,28169.04,28178.95,28188.33,28191.58,28197.97,28202.93,28206.61,28214.27,28225.84,28239.87,28256.14,28268.95]]]},"^RUT":{"dates":["2025-12-22","2025-12-23","2025-12-24","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22"],"series":[["Russell 2000","ink",[2558.78,2541.12,2548.08,2534.35,2519.8,2500.59,2481.91,2508.22,2547.92,2582.9,2575.42,2603.91,2624.22,2635.69,2633.11,2651.64,2674.56,2677.74,2645.36,2698.17,2718.77,2669.16,2659.67,2666.7,2653.55,2654.78,2613.74,2640.28,2648.5,2624.55,2577.65,2670.34,2689.05,2679.77,2669.47,2615.83,2646.7,2646.59,2658.61,2665.09,2663.78,2620.99,2652.33,2663.33,2677.29,2632.36,2655.94,2608.36,2636.01,2585.57,2525.3,2553.67,2548.08,2542.9,2488.99,2480.05,2503.29,2519.99,2478.64,2494.71,2438.45,2494.23,2505.44,2536.38,2493.32,2449.7,2414.01,2496.37,2512.37,2530.04,2540.64,2544.95,2620.46,2636.31,2630.59,2670.49,2705.67,2713.66,2719.6,2776.9,2792.96,2764.97,2785.38,2775.1,2787.0,2788.19,2756.05,2739.47,2799.91,2812.82,2796.0,2845.0,2886.77,2839.63,2861.21,2870.64,2842.83,2843.93,2863.09,2793.3,2775.1,2747.07,2817.37,2843.45,2869.23,2920.54,2919.94,2936.57,2919.34,2905.76,2931.96,2893.51,2935.33,2833.5,2855.42,2867.02,2835.46,2921.03,2943.99,2965.09,2939.2,2917.98,2979.77,3004.4,2975.48,2986.63,3007.86,3010.08,3010.42,3024.37,3012.59,2996.11,3009.54,2982.49,2956.39,2992.54,2977.81,2953.17,2964.76,2976.26,2974.57,2962.22,2942.43,2987.4,2959.94,2940.16,2930.0,2948.04,2953.8,2906.31,2946.1,2931.34,2981.91,3036.98,3019.19,3001.55,3034.49,3017.4,3027.12,3045.48,3052.85,3068.42,3057.54,3017.89,3032.94,2992.43,3017.87,2995.08,3010.02,3005.9,3014.34,2972.37,2956.45,2920.13,2953.17,2968.27,2975.65,2960.2,2921.24,2890.95,2903.94,2892.24,2870.29,2858.81,2874.63,2860.4,2875.36,2889.92,2838.66,2835.57,2837.55,2817.91,2807.92,2796.86,2806.63,2832.9,2847.14,2830.3,2793.2,2794.13,2806.98,2794.48,2783.37,2729.53,2767.27,2721.37,2728.3,2773.42,2781.02,2784.03,2775.9,2786.42,2818.87,2830.51,2859.22,2811.84,2805.88,2812.45,2856.95,2729.89,2754.11,2840.81,2821.38,2846.26,2799.06,2790.49,2742.94,2701.87,2714.31,2655.11,2581.79,2669.66,2684.94,2704.06,2750.3,2751.26,2766.06,2781.24,2778.7,2772.91,2725.26,2716.49,2734.86,2653.03,2646.16,2620.58,2585.55,2606.77,2667.86,2687.17,2695.66,2676.8665]],["50-day avg","acc",[2472.1,2473.69,2474.74,2475.04,2476.09,2477.06,2476.7,2477.11,2479.04,2481.04,2482.28,2483.95,2486.3,2489.32,2492.66,2496.11,2500.18,2505.18,2508.8,2514.38,2520.1,2524.37,2528.4,2532.72,2538.13,2543.46,2548.91,2554.74,2560.75,2567.14,2571.3,2576.42,2580.88,2584.76,2588.14,2591.07,2594.7,2597.39,2599.94,2602.82,2605.67,2607.57,2609.42,2610.88,2613.39,2615.43,2618.16,2620.48,2623.04,2624.16,2623.5,2623.75,2623.75,2623.92,2623.3,2622.89,2623.32,2623.55,2622.17,2620.4,2617.66,2615.47,2613.1,2611.11,2608.31,2604.27,2599.06,2595.44,2592.78,2589.41,2585.85,2583.37,2582.58,2581.97,2581.52,2581.83,2583.67,2585.14,2586.56,2589.61,2593.91,2595.8,2597.73,2599.64,2601.99,2605.43,2607.62,2609.48,2612.31,2615.26,2617.9,2622.38,2627.07,2630.6,2634.28,2639.04,2642.78,2647.49,2652.03,2656.19,2661.18,2665.05,2670.44,2676.45,2684.05,2692.86,2701.2,2709.53,2718.34,2726.56,2736.43,2744.42,2753.02,2758.96,2766.2,2774.55,2782.98,2791.47,2800.1,2808.8,2816.78,2824.24,2831.42,2838.78,2845.68,2852.0,2858.05,2863.98,2869.79,2874.74,2879.14,2883.76,2888.24,2892.39,2895.78,2899.86,2904.3,2908.57,2911.87,2915.14,2918.71,2921.05,2922.17,2925.12,2927.1,2928.49,2930.23,2932.31,2934.13,2936.39,2939.81,2943.49,2946.78,2950.65,2953.65,2955.27,2957.57,2959.18,2961.34,2964.13,2966.55,2970.05,2972.49,2976.18,2979.73,2982.24,2985.89,2987.37,2988.69,2989.5,2991.01,2992.09,2991.63,2989.94,2989.5,2989.13,2988.49,2987.49,2985.7,2983.04,2980.86,2978.79,2976.0,2973.53,2971.89,2969.25,2967.2,2965.93,2963.41,2960.6,2957.86,2954.97,2952.28,2948.47,2945.41,2943.26,2941.6,2939.25,2936.04,2933.79,2931.01,2928.27,2924.3,2918.15,2913.11,2907.51,2901.39,2896.51,2891.59,2886.36,2880.82,2875.18,2870.4,2866.66,2863.18,2859.57,2855.33,2851.68,2848.62,2843.1,2837.89,2835.26,2832.56,2831.08,2828.0,2824.44,2819.79,2814.62,2810.48,2805.77,2799.32,2794.87,2791.17,2788.07,2785.58,2783.4,2781.22,2779.04,2777.84,2776.59,2774.34,2772.32,2770.85,2767.98,2764.77,2760.52,2755.29,2750.82,2748.31,2746.17,2743.95,2741.6]],["200-day avg","sup",[2248.27,2250.88,2253.5,2256.04,2258.67,2260.96,2263.02,2265.32,2267.64,2270.22,2272.81,2275.28,2277.93,2280.73,2283.57,2286.71,2290.03,2293.35,2296.35,2300.29,2304.75,2309.05,2313.54,2317.31,2321.42,2325.39,2329.06,2332.84,2336.77,2340.49,2344.17,2348.07,2351.92,2355.54,2359.09,2362.35,2365.7,2369.11,2372.52,2375.74,2379.04,2382.23,2385.54,2388.73,2392.0,2394.7,2397.47,2400.09,2402.8,2405.16,2407.26,2409.5,2412.01,2414.5,2416.74,2418.69,2420.87,2423.1,2425.16,2427.28,2428.96,2430.94,2432.98,2435.0,2436.74,2438.21,2439.54,2441.32,2443.38,2445.41,2447.6,2449.76,2452.32,2454.84,2457.18,2459.85,2462.52,2465.23,2467.95,2470.85,2473.68,2476.26,2479.12,2481.85,2484.52,2487.14,2489.75,2492.2,2495.17,2498.1,2500.81,2503.84,2507.12,2510.07,2512.96,2516.05,2518.96,2521.9,2525.0,2527.8,2530.62,2533.52,2536.55,2539.64,2542.88,2546.41,2549.91,2553.51,2556.7,2559.59,2562.75,2565.78,2568.99,2571.77,2574.7,2577.67,2580.04,2582.94,2585.87,2588.83,2591.63,2594.39,2597.53,2600.8,2603.78,2606.76,2609.82,2612.96,2616.13,2619.14,2622.22,2625.17,2628.2,2631.08,2633.52,2636.24,2638.82,2641.29,2643.94,2646.77,2649.47,2652.1,2654.63,2657.36,2659.87,2662.19,2664.4,2666.85,2669.2,2671.39,2674.15,2676.5,2678.93,2681.51,2684.28,2687.02,2689.7,2692.34,2695.22,2698.04,2700.73,2703.47,2706.23,2708.89,2711.73,2714.29,2717.03,2719.86,2722.59,2725.53,2728.43,2731.02,2733.51,2735.85,2738.71,2741.61,2744.78,2747.83,2750.7,2753.63,2756.3,2758.69,2760.71,2762.58,2764.45,2766.4,2768.46,2770.35,2771.88,2773.45,2775.04,2776.49,2777.74,2778.77,2780.04,2781.55,2783.19,2784.88,2786.31,2787.63,2788.87,2790.14,2791.32,2792.29,2793.53,2794.64,2795.87,2797.19,2798.36,2799.36,2800.37,2801.28,2802.25,2803.23,2804.36,2805.16,2805.81,2806.49,2807.55,2807.7,2807.88,2808.74,2809.55,2810.45,2811.17,2811.85,2812.5,2812.81,2813.14,2813.29,2813.31,2813.31,2813.28,2813.41,2813.81,2814.49,2815.08,2815.76,2816.36,2816.9,2817.2,2817.68,2818.09,2818.04,2817.89,2817.83,2817.48,2817.47,2817.63,2818.14,2818.99,2819.6]]]},"vix":{"dates":["2025-12-22","2025-12-23","2025-12-24","2025-12-26","2025-12-29","2025-12-30","2025-12-31","2026-01-02","2026-01-05","2026-01-06","2026-01-07","2026-01-08","2026-01-09","2026-01-12","2026-01-13","2026-01-14","2026-01-15","2026-01-16","2026-01-20","2026-01-21","2026-01-22","2026-01-23","2026-01-26","2026-01-27","2026-01-28","2026-01-29","2026-01-30","2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22"],"series":[["VIX","acc",[14.08,14.0,13.47,13.6,14.2,14.33,14.95,14.51,14.9,14.75,15.38,15.45,14.49,15.12,15.98,16.75,15.84,15.86,20.09,16.9,15.64,16.09,16.15,16.35,16.35,16.88,17.44,16.34,18.0,18.64,21.77,20.37,17.36,17.79,17.65,20.82,20.6,20.29,19.62,20.23,19.09,21.01,19.55,17.93,18.63,19.86,21.44,23.57,21.15,23.75,29.49,25.5,24.93,24.23,27.29,27.19,23.51,22.37,25.09,24.06,26.78,26.15,26.95,25.33,27.44,31.05,30.61,25.25,24.54,23.87,24.17,25.78,21.04,19.49,19.23,19.12,18.36,18.17,17.94,17.48,18.87,19.5,18.92,19.31,18.71,18.02,17.83,18.81,16.89,16.99,18.29,17.38,17.39,17.08,17.19,18.38,17.99,17.87,17.26,18.43,17.82,18.06,17.44,16.76,16.7,17.01,16.29,15.74,15.32,16.05,15.77,16.06,15.4,21.51,18.92,19.87,22.22,19.44,17.68,16.2,16.41,18.44,16.4,17.28,19.49,18.63,18.89,18.41,17.65,16.45,16.59,16.15,15.57,16.13,16.9,15.84,15.03,17.16,16.5,15.67,16.73,18.77,18.65,17.05,16.64,18.7,18.58,18.67,18.21,20.66,17.09,15.99,15.86,16.5,15.81,15.15,14.9,15.46,15.28,14.55,14.63,14.25,15.19,15.84,14.89,16.01,15.13,15.85,15.45,15.21,14.51,14.43,14.92,16.34,15.2,14.32,14.53,15.72,16.46,17.84,15.84,17.1,17.2,17.71,15.44,14.81,14.87,14.21,15.18,15.67,14.87,16.07,16.04,16.34,16.39,15.31,15.52,15.01,15.08,15.41,14.84,15.21,15.27,16.87,16.46,19.99,18.44,17.31,16.68,19.03,19.45,18.39,17.52,16.91,17.2,19.42,21.15,20.83,16.61,28.18,25.64,19.92,19.46,17.49,18.7,19.3,22.91,25.46,24.56,28.44,35.89,26.62,26.36,28.29,23.81,21.96,19.26,18.38,18.46,21.67,23.26,21.83,20.73,26.23,23.25,24.61,25.4,23.77,20.38,17.39,17.0,17.35]]],"ref":20}},"GAIN":[["EXE  Expand Energy",4.96,"+4.96%"],["EQT  EQT",4.42,"+4.42%"],["GILD  Gilead Sciences",3.76,"+3.76%"],["GDDY  GoDaddy",3.64,"+3.64%"],["OXY  Occidental Petroleum",2.73,"+2.73%"],["HCA  HCA Healthcare",2.72,"+2.72%"],["CMCSA  Comcast",2.67,"+2.67%"],["COR  Cencora",2.66,"+2.66%"]],"LOSE":[["CDNS  Cadence Design Systems",-13.86,"−13.86%"],["COHR  Coherent",-12.62,"−12.62%"],["SNPS  Synopsys",-10.68,"−10.68%"],["TER  Teradyne",-8.35,"−8.35%"],["LITE  Lumentum",-8.12,"−8.12%"],["MRVL  Marvell Technology",-7.64,"−7.64%"],["MPWR  Monolithic Power",-7.46,"−7.46%"],["CIEN  Ciena",-7.36,"−7.36%"]],"MEGA":[["AAPL  Apple",-0.14,"−0.14%"],["GOOGL  Alphabet",-0.08,"−0.08%"],["MSFT  Microsoft",0.03,"+0.03%"],["NVDA  Nvidia",-4.6,"−4.60%"],["AMZN  Amazon",1.19,"+1.19%"],["SPCX  SpaceX",-0.94,"−0.94%"],["ANT  Anthropic",-7.17,"−7.17%"],["META  Meta Platforms",1.32,"+1.32%"],["AVGO  Broadcom",-2.71,"−2.71%"],["TSLA  Tesla",0.16,"+0.16%"],["BRK.B  Berkshire Hathaway",1.11,"+1.11%"],["LLY  Eli Lilly",0.55,"+0.55%"],["WMT  Walmart",1.05,"+1.05%"],["MU  Micron Technology",-3.26,"−3.26%"]],"SECD":[["Energy (XLE)",1.49,"+1.49%"],["Communication services (XLC)",0.87,"+0.87%"],["Consumer staples (XLP)",0.8,"+0.80%"],["Real estate (XLRE)",0.68,"+0.68%"],["Utilities (XLU)",0.58,"+0.58%"],["Financials (XLF)",0.55,"+0.55%"],["Consumer discretionary (XLY)",0.46,"+0.46%"],["Health care (XLV)",0.27,"+0.27%"],["Materials (XLB)",0.08,"+0.08%"],["Industrials (XLI)",-0.19,"−0.19%"],["Technology (XLK)",-2.28,"−2.28%"]],"ODDS":[["Raise to 4.25–4.50%",82.7,"82.7%","Monday 82.7% · a week ago 82.7%"],["Hold at 4.00–4.25%",17.3,"17.3%","Monday 17.3% · a week ago 17.3%"]],"IDX":[["^GSPC","S&P 500","500 large companies","7,318.07","+6.16%","#health"],["^NDX","Nasdaq 100","tech-heavy","27,528.26","+7.00%","#health"],["^RUT","Russell 2000","small companies","2,676.87","+3.53%","#health"],["vix","VIX","volatility index","17.35","−8.05 pts","#vol"]],"SECB":[["Communication Services (17 of 22)",77.3,"77%"],["Real Estate (20 of 29)",69.0,"69%"],["Healthcare (34 of 60)",56.7,"57%"],["Technology (37 of 85)",43.5,"44%"],["Industrials (32 of 76)",42.1,"42%"],["Consumer Discretionary (17 of 55)",30.9,"31%"],["Utilities (9 of 30)",30.0,"30%"],["Materials (5 of 18)",27.8,"28%"],["Consumer Staples (8 of 31)",25.8,"26%"],["Financials (18 of 75)",24.0,"24%"],["Energy (5 of 22)",22.7,"23%"]]};
+const C=D.C;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sg=t=>/^\s*[−-]/.test(t)&&!/^[−-]0\.0%$/.test(t)?'dn':/^\s*\+/.test(t)&&!/^\+0\.0%$/.test(t)?'up':'';
+const $=id=>document.getElementById(id);
+/* diverging bar rows, zero line placed so both sides share one scale */
+function bars(id,rows,o={}){
+ const vals=rows.map(r=>r[1]),mn=Math.min(0,...vals),mx=Math.max(0,...vals),span=(mx-mn)||1;
+ const z=o.oneway?0:(-mn/span*100);
+ $(id).innerHTML=rows.map(r=>{const v=r[1],w=Math.abs(v)/(o.oneway?100:span)*100,l=v<0?z-w:z,cls=o.oneway?'neu':v<0?'neg':v>0?'pos':'neu';
+  return `<div class="br"><span class="bl">${esc(r[0])}</span><span class="bt" style="--z:${o.oneway?'0%':z+'%'}"><i class="${cls}" style="left:${l}%;width:${Math.max(w,v?0.6:0)}%"></i></span><span class="bv ${o.oneway?'':sg(r[2])}">${esc(r[2])}</span></div>`+(r[3]&&o.sub?`<p class="bsub">${esc(r[3])}</p>`:'')}).join('');
+}
+bars('gain',D.GAIN);bars('lose',D.LOSE);bars('mega',D.MEGA);bars('secd',D.SECD);bars('odds',D.ODDS,{oneway:1,sub:1});
+if(D.SECB&&$('secb'))bars('secb',D.SECB,{oneway:1});
+/* index panel: one row per D.IDX entry [chart key, name, what it is, close, change over five sessions, link]; sparkline = last 6 daily closes in C */
+$('idx').innerHTML=D.IDX.map(r=>{const a=((C[r[0]]||{series:[[0,0,[]]]}).series[0][2]).filter(v=>v!=null).slice(-6),lo=Math.min(...a),hi=Math.max(...a),k=sg(r[4]);
+ const pts=a.length>1?a.map((v,i)=>(80*i/(a.length-1)).toFixed(0)+','+(hi==lo?16:28-24*(v-lo)/(hi-lo)).toFixed(2)).join(' '):'';
+ return `<a class="stock" href="${esc(r[5])}"><div><b>${esc(r[1])}</b><small>${esc(r[2])}</small></div><svg class="${k}" viewBox="0 0 80 32" role="img" aria-label="${esc(r[1])}, last six closes"><polyline fill="none" points="${pts}" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></polyline></svg><div><b>${esc(r[3])}</b><small class="${k}">${esc(r[4])}</small></div></a>`}).join('');
+
+/* line charts */
+const col={ink:'--ink',acc:'--s2',sup:'--s1',grn:'--s3'};
+const fmt=(v,u)=>v==null?'—':(Math.abs(v)>=1000?v.toLocaleString('en-US',{maximumFractionDigits:2}):v.toFixed(2))+(u||'');
+const fd=(s,o)=>new Date(s+'T12:00:00').toLocaleDateString('en-US',o||{month:'short',day:'numeric',year:'numeric'});
+function draw(el){
+ let c=C[el.dataset.c]; if(!c) return;
+ const size=Number(el.dataset.size);
+ if(size)c={...c,dates:c.dates.slice(-size),series:c.series.map(([a,b,d])=>[a,b,d.slice(-size)])};
+ const many=c.series.length>1,W=el.clientWidth,wide=W>=520&&!el.dataset.peak;
+ const lg=many?'<div class="legend">'+c.series.map(se=>`<span><i style="background:var(${col[se[1]]})"></i>${esc(se[0])}</span>`).join('')+'</div>':'';
+ el.innerHTML=lg; const lh=many?el.firstChild.offsetHeight+6:0, H=el.clientHeight-lh; if(W<60||H<60) return;
+ const labW=many&&wide?Math.max(...c.series.map(s=>s[0].length))*6.8+16:wide?58:10;
+ const pl=46,pr=labW,pt=18,pb=22;
+ let vals=[];c.series.forEach(s=>s[2].forEach(v=>{if(v!=null)vals.push(v)}));
+ const ref=c.ref!=null?c.ref:c.base; if(ref!=null)vals.push(ref);
+ let mn=Math.min(...vals),mxv=Math.max(...vals);const pad=(mxv-mn)*0.07||1;mn-=pad;mxv+=pad;
+ const n=c.dates.length,x=i=>pl+(W-pl-pr)*i/(n-1),y=v=>pt+(H-pt-pb)*(1-(v-mn)/(mxv-mn));
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.series.map(t=>t[0]).join(', '))}">`;
+ for(let k=0;k<=4;k++){const v=mn+(mxv-mn)*k/4,yy=y(v);s+=`<line x1="${pl}" x2="${W-pr}" y1="${yy}" y2="${yy}" style="stroke:var(--line)" stroke-width="1"/><text x="${pl-8}" y="${yy+4}" text-anchor="end">${v>=1000?Math.round(v).toLocaleString('en-US'):v.toFixed(v<10?2:0)}${c.unit||''}</text>`}
+ const ticks=Math.max(2,Math.min(6,Math.floor((W-pl-pr)/90)));
+ for(let k=0;k<=ticks;k++){const i=Math.round((n-1)*k/ticks);s+=`<text x="${x(i)}" y="${H-4}" text-anchor="${k==0?'start':k==ticks?'end':'middle'}">${fd(c.dates[i],{month:'short',day:size&&size<90?'numeric':undefined,year:!size&&(k==0||k==ticks)?'2-digit':undefined})}</text>`}
+ if(ref!=null)s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(ref)}" y2="${y(ref)}" style="stroke:var(--mut)" stroke-dasharray="4 4"/>`;
+ const order=c.series.map((se,j)=>j).sort((a,b)=>(c.series[a][1]=='ink')-(c.series[b][1]=='ink'));
+ order.forEach(j=>{const se=c.series[j];let d='',on=false;se[2].forEach((v,i)=>{if(v==null){on=false;return}d+=(on?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);on=true});s+=`<path d="${d}" fill="none" style="stroke:var(${col[se[1]]})" stroke-width="${se[1]=='ink'||!many?2:1.5}" stroke-linejoin="round"/>`});
+ if(el.dataset.peak&&!size){const a=c.series[0][2];let pi=0;a.forEach((v,i)=>{if(v>a[pi])pi=i});const px=x(pi),py=y(a[pi]);const anc=px>W*0.7?'end':'start';
+  s+=`<circle cx="${px}" cy="${py}" r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="2"/><text x="${px+(anc=='end'?-8:8)}" y="${py-8}" text-anchor="${anc}" class="lab">High ${fmt(a[pi])} · ${fd(c.dates[pi],{month:'short',day:'numeric'})}</text>`}
+ if(el.dataset.peak){const gid='fade'+els.indexOf(el);
+ const path=s.match(/<path d="([^"]+)"/g).at(-1).split('"')[1];
+ s=s.replace('<path ',`<defs><linearGradient id="${gid}" x2="0" y2="1"><stop stop-color="var(--slate)" stop-opacity=".22"/><stop offset="1" stop-color="var(--slate)" stop-opacity="0"/></linearGradient></defs><path d="${path} L${W-pr} ${H-pb} L${pl} ${H-pb}Z" fill="url(#${gid})"/><path `);
+ }
+ /* direct end labels, nudged apart */
+ if(wide){let L=c.series.map(se=>{let i=se[2].length-1;while(i>0&&se[2][i]==null)i--;return{t:many?se[0]:fmt(se[2][i],c.unit),y:y(se[2][i]),cy:y(se[2][i]),k:se[1],i}}).sort((a,b)=>a.y-b.y);
+  for(let k=1;k<L.length;k++)if(L[k].y-L[k-1].y<15)L[k].y=L[k-1].y+15;
+  L.forEach(l=>{s+=`<circle cx="${x(l.i)}" cy="${l.cy}" r="3.5" style="fill:var(${col[l.k]});stroke:var(--card)" stroke-width="2"/><text x="${x(l.i)+8}" y="${l.y+4}" class="lab">${esc(l.t)}</text>`})}
+ s+=`<g class="hv" style="display:none"><line y1="${pt}" y2="${H-pb}" style="stroke:var(--mut)" stroke-width="1"/>${c.series.map(se=>`<circle r="4" style="fill:var(${col[se[1]]});stroke:var(--card)" stroke-width="2"/>`).join('')}</g><rect x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent"/></svg>`;
+ el.innerHTML=lg+s+'<div class="tip"></div>';
+ const svg=el.querySelector('svg'),g=svg.querySelector('.hv'),tip=el.querySelector('.tip'),ln=g.querySelector('line'),dots=g.querySelectorAll('circle');
+ const move=e=>{const r=svg.getBoundingClientRect(),mxp=e.clientX-r.left;let i=Math.round((mxp-pl)/(W-pl-pr)*(n-1));i=Math.max(0,Math.min(n-1,i));
+  g.style.display='';ln.setAttribute('x1',x(i));ln.setAttribute('x2',x(i));
+  c.series.forEach((se,j)=>{const v=se[2][i];dots[j].style.display=v==null?'none':'';if(v!=null){dots[j].setAttribute('cx',x(i));dots[j].setAttribute('cy',y(v))}});
+  tip.innerHTML=`<b>${fd(c.dates[i])}</b>`+c.series.map(se=>`<div><i style="background:var(${col[se[1]]})"></i>${esc(se[0])}: <strong>${fmt(se[2][i],c.unit)}</strong></div>`).join('');
+  tip.style.opacity=1;const tw=tip.offsetWidth;let tx=x(i)+12;if(tx+tw>W)tx=x(i)-tw-12;tip.style.left=Math.max(0,tx)+'px';tip.style.top=(lh+pt)+'px'};
+ const out=()=>{g.style.display='none';tip.style.opacity=0};
+ svg.addEventListener('pointermove',move);svg.addEventListener('pointerdown',move);svg.addEventListener('pointerleave',out);
+}
+const els=[...document.querySelectorAll('.ch')];
+const cro=new ResizeObserver(es=>es.forEach(e=>draw(e.target)));
+els.forEach(e=>cro.observe(e));
+document.querySelectorAll('#range button').forEach(b=>b.onclick=()=>{
+ document.querySelector('#range .sel').classList.remove('sel');b.classList.add('sel');
+ const h=document.querySelector('.focus .ch');h.dataset.size=b.dataset.n;draw(h)
+});
+/* dark by default; the switch sets data-mode on <html> and remembers the choice on this device */
+const mode=$('mode'),root=document.documentElement;
+const paint=()=>{const l=root.dataset.mode=='light';mode.textContent=l?'☾':'☼';mode.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode')};
+mode.onclick=()=>{const l=root.dataset.mode!='light';if(l)root.dataset.mode='light';else delete root.dataset.mode;try{localStorage.setItem('mw-mode',l?'light':'dark')}catch(e){}paint()};paint();
+const menu=document.querySelector('nav details');
+document.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('a'))menu.open=false});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')menu.open=false});
+}
+</script>
+</body>
+</html>
